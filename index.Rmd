@@ -119,7 +119,7 @@ paths <- c(
   "images/indigo-release.jpg",
   
   "images/deer.jpg",
-  "images/montanus.jpeg",
+  "images/rvt_toad.jpg",
   "images/grouse.jpg",
   
   "images/prep-tray.jpg",
@@ -136,7 +136,9 @@ paths <- c(
   
   "images/bat.jpg",
   "images/tigris_25mar18_1a.JPG",
-  "images/wild-horses-cropped.jpg"
+  "images/wild-horses-cropped.jpg",
+  
+  "images/montanus.jpeg"
   )
 
 slickR(obj=paths, height=175) + 

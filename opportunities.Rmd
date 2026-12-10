@@ -57,7 +57,7 @@ pre { /* Code block - determines code spacing between lines */ font-size: 14px;}
 
 <img src="images/lab_meeting.jpg" style="width:30%; border:2px solid; margin-right: 20px" align="right">
 
-**2025 Spring**: We are recruiting a **post-doctoral researcher** to help study **mountain lion** population genetics in Nevada. A job advertisement is [here](files/jobad_lion_popgen_postdoc.pdf). Please reach out if you are interested!
+**2026 Fall**: Marjorie Matocq and I are recruiting a **post-doctoral researcher** to help study **mountain lion** population genetics in Nevada. A job advertisement is [here](files/jobad_lion_popgen_postdoc.pdf). Please reach out if you are interested!
 
 More generally, please reach out to me if you are interested in working with us!
 
