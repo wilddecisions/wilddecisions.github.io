@@ -63,23 +63,21 @@ Below are publications and PDF reprints from Brian Folt and the Wildlife Decisio
 
 [ii] B Lowrey, JL McKee, S Bergen, S Bundick, P Carl, M Cowardin, J Falke, S Fitkin, **B Folt**, et al. **In review**. Ungulate migrations of the Western United States, volume 7. U.S. Geological Survey, Scientific Investigations Report.
 
-[iii] **B Folt**, M Crabb, P Griffin, KA Schoenecker. **In prep**. Drivers of wild horse population growth in the western United States.
-
 <img src="images/elk_SEMS.jpg" style="width:20%; border:1px solid; margin-left: 15px" align="right">
+
+[iii] **B Folt**, M Crabb, P Griffin, KA Schoenecker. **In prep**. Drivers of wild horse population growth in the western United States.
 
 [iv] **B Folt**, M Swartwout, C Guyer. **In prep**. Declining colonization, not trait-driven extinction, drives snake species loss in an isolated tropical reserve.
 
-[v] AE Window, N LaHue, C Morris, T Allen, H Burkett, M Jeffress, C McKee, **B Folt**. **In prep**. Seasonal elk mortality syndrome: a novel wildlife disease stressor for elk (*Cervus canadensis*) in the Great Basin.
-
 <img src="images/rvt_toad.jpg" style="width:20%; border:1px solid; margin-left: 15px" align="right">
+
+[v] AE Window, T Allen, M Jeffress, N LaHue, C Morris, H Burkett, C McKee, **B Folt**. **In prep**. Seasonal elk mortality syndrome: a novel wildlife health concern for elk (*Cervus canadensis*) in the Great Basin.
 
 [vi] H Cayuela, ..., **B Folt**, and 292 other coauthors. **In prep**. Environmental realms and trophic strategies shape reptile survival.
 
-[vii] **B Folt**, M West, C Klinger. **In prep**. Breeding phenology of the Railroad Valley toad (*Anaxyrus nevadensis*) revealed by passive acoustic monitoring and machine learning.
-
 <img src="images/session_team.JPG" style="width:20%; border:1px solid; margin-left: 15px" align="right">
 
-[viii] T Shane, PJ Williams, **B Folt**, RA Washington-Allen, BL Perryman. **In prep**. Application of a hierarchical zero-inflated beta model to evaluate early stages of targeted grazing treatment application on an invasive annual grass.
+[vii] **B Folt**, M West, C Klinger. **In prep**. Breeding phenology of the Railroad Valley toad (*Anaxyrus nevadensis*) revealed by passive acoustic monitoring and machine learning.
 
 ### <u>2026</u>
 
